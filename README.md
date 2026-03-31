@@ -102,7 +102,7 @@ The script handles the following errors out of the box:
 
 ## Want to Go Further?
 
-This is the Beta release of the NuroZA API. If you're building a platform and want to embed video generation directly into your product, reach out via the [NuroZA website](https://www.nuroza.co.za) or DM us on LinkedIn.
+This is the Beta release of the NuroZA API. If you're building a platform and want to embed video generation directly into your product, reach out to asonele.gevenga@nuroza.co.za or kuhle.tsengwa@nuroza.co.za or DM us on LinkedIn.
 
 ---
 
